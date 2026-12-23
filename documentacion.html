@@ -35,7 +35,7 @@
   <div class="marco doc">
     <a class="marca" href="index.html" aria-label="ExtMusic, inicio"><img src="assets/img/icono.svg" alt="" width="28" height="28">ExtMusic</a>
     <span class="doc__tipo">Reproductor de música para Android</span>
-    <span class="doc__rev"><!-- auto:rev -->v1.4.3 · 28-11-2026<!-- /auto:rev --></span>
+    <span class="doc__rev"><!-- auto:rev -->v1.4.5 · 22-12-2026<!-- /auto:rev --></span>
     <div class="idioma" role="group" aria-label="Idioma">
       <a href="documentacion.html" aria-current="true" lang="es">ES</a>
       <span aria-hidden="true">/</span>
@@ -70,7 +70,7 @@
 <main id="contenido">
   <section class="marco seccion" aria-labelledby="t-pagina">
     <h1 class="titular" id="t-pagina">Documentación</h1>
-    <p class="subtitulo">Cómo usar ExtMusic 1.4.3, <span class="marcador">con los nombres exactos</span> de cada opción de la app.</p>
+    <p class="subtitulo">Cómo usar ExtMusic 1.4.5, <span class="marcador">con los nombres exactos</span> de cada opción de la app.</p>
     <nav class="toc" aria-label="Contenido de esta página">
       <p class="etiqueta">En esta página</p>
       <ol>
@@ -114,6 +114,7 @@
           <li><strong>Cola:</strong> toca «A continuación» en el reproductor. Arrastra el asa de una canción para reordenarla o quítala (puedes deshacerlo).</li>
           <li><strong>Reproducción automática</strong> (<em>Ajustes → Reproducción</em>): al terminar la cola, sigue con canciones parecidas. También se activa desde la propia cola.</li>
           <li><strong>Temporizador de sueño:</strong> en el menú ⋮ del reproductor.</li>
+          <li><strong>Compartir:</strong> en el menú ⋮ de una canción o del reproductor. Envía solo su enlace de YouTube Music; la música del teléfono no tiene enlace.</li>
           <li><strong>Barajar al reproducir una lista</strong>: la canción que elijas suena primero y el resto en orden aleatorio.</li>
           <li><strong>Ocultar canciones explícitas</strong>: no aparecen en búsquedas, recomendaciones ni listas.</li>
           <li><strong>Seguir sonando al cerrar la app</strong>: si lo apagas, la música se detiene al quitar la app de recientes.</li>
@@ -128,12 +129,14 @@
 
   <section class="marco seccion" id="letras" aria-labelledby="t-3">
     <h2 class="titulo-sec" id="t-3"><span class="titulo-sec__num">3</span>Letras</h2>
-    <p>Las letras sincronizadas vienen de LRCLIB y, si no hay, de KuGou. La app también usa archivos <code>.lrc</code> locales. En el reproductor, toca «Ver completa» en la tarjeta de la letra para verla a pantalla completa.</p>
+    <p>Las letras sincronizadas vienen de LRCLIB y, si no hay, de KuGou. En <em>Ajustes → Letras</em> puedes elegir la fuente. La app también usa archivos <code>.lrc</code> locales. En el reproductor, toca «Ver completa» en la tarjeta de la letra para verla a pantalla completa.</p>
     <div class="tabla"><table class="datos">
       <caption>Tabla 2. Ajustes → Letras (y Descargas)</caption>
       <thead><tr><th scope="col">Opción</th><th scope="col">Qué hace</th></tr></thead>
       <tbody>
         <tr><th scope="row">Mostrar letras</th><td>Muestra letras sincronizadas en la pantalla de reproducción.</td></tr>
+        <tr><th scope="row">Relleno de la letra</th><td>En la letra a pantalla completa, la línea que suena se va llenando al ritmo de la voz. Necesita tiempos por palabra, que KuGou no trae; usa un poco más de procesador.</td></tr>
+        <tr><th scope="row">Fuente de las letras</th><td>Automática (LRCLIB y, si no tiene la letra, KuGou), Solo LRCLIB o Solo KuGou.</td></tr>
         <tr><th scope="row">Tamaño del texto</th><td>Tamaño del texto de las letras.</td></tr>
         <tr><th scope="row">Sincronía de la letra</th><td>Si la letra va adelantada (p. ej. con auriculares Bluetooth), súbelo.</td></tr>
         <tr><th scope="row">Guardar letras</th><td>En <em>Ajustes → Descargas</em>: guarda las letras para verlas sin conexión.</td></tr>
@@ -150,7 +153,7 @@
       <thead><tr><th scope="col">Opción</th><th scope="col">Qué hace</th></tr></thead>
       <tbody>
         <tr><th scope="row">Calidad de descarga</th><td>Calidad de los archivos descargados (por ejemplo, Normal · ~70 kbps · Opus).</td></tr>
-        <tr><th scope="row">Solo con WiFi</th><td>Las descargas esperan a tener WiFi.</td></tr>
+        <tr><th scope="row">Solo con WiFi</th><td>Las descargas esperan a tener WiFi, también las de «Descargar al dar me gusta».</td></tr>
         <tr><th scope="row">Descargar al dar me gusta</th><td>Cada canción que marques con el corazón se descarga sola.</td></tr>
       </tbody>
     </table></div>
@@ -183,8 +186,9 @@
     <h2 class="titulo-sec" id="t-7"><span class="titulo-sec__num">7</span>Biblioteca y perfiles</h2>
     <ul>
       <li><strong>Me gusta y playlists:</strong> en la pestaña Biblioteca. «Crear playlist» para empezar una.</li>
+      <li><strong>Menú ⋮ de una playlist</strong> (en Biblioteca): Reproducir, Aleatorio, Añadir a la cola, Añadir a playlist, Compartir (un enlace por cada 50 canciones) y Borrar. Dentro de una playlist, el menú ⋮ de cada canción tiene <strong>Quitar de esta playlist</strong>.</li>
       <li><strong>Importar de YouTube</strong> (icono de enlace en Biblioteca): pega el enlace de una playlist o álbum de YouTube o YouTube Music, pública o no listada (las privadas no se pueden). Si ya la importaste, se añaden las canciones nuevas.</li>
-      <li><strong>Perfiles de gusto</strong> (<em>Ajustes → Tus datos</em>, o «Principal» en Inicio): cada perfil tiene su propio historial, recomendaciones, Me gusta y playlists. Las descargas son de todos. Hasta 5 perfiles; uno nuevo empieza vacío y no cambia lo que te sale en los demás.</li>
+      <li><strong>Perfiles de gusto</strong> (<em>Ajustes → Tus datos</em>, o «Principal» en Inicio): cada perfil tiene su propio historial, recomendaciones, Me gusta, playlists, descargas y cola. Si otro perfil ya descargó una canción, no se vuelve a bajar. Hasta 5 perfiles; uno nuevo empieza vacío y no cambia lo que te sale en los demás.</li>
       <li><strong>No recomendar:</strong> desde el menú de una canción. Las marcadas están en <em>Ajustes → Tus datos → Canciones no recomendadas</em>.</li>
     </ul>
   </section>
@@ -194,9 +198,9 @@
     <div class="doc-col">
       <div>
         <ol class="pasos">
-          <li><div><strong>Exportar backup</strong> (<em>Ajustes → Tus datos</em>): guarda tus me gusta, playlists, historial, cola y ajustes en un archivo comprimido <code>.extmusic</code>, donde tú elijas. La app genera y comprueba la copia antes de abrir ese archivo; si falla la escritura final o la app se cierra en ese momento, puede quedar incompleto. Si la biblioteca supera el tamaño máximo de un backup, se dejan fuera las canciones sin uso (las que no están descargadas ni en una playlist y no tienen Me gusta, escuchas ni «No recomendar») y, si hace falta, se recorta la cola.</div></li>
+          <li><div><strong>Exportar backup</strong> (<em>Ajustes → Tus datos</em>): guarda tus me gusta, playlists, historial, cola y ajustes en un archivo comprimido <code>.extmusic</code>, donde tú elijas. La app genera y comprueba la copia antes de abrir ese archivo; si falla la escritura final o la app se cierra en ese momento, puede quedar incompleto. Si la biblioteca no cabe en un solo archivo, la app la reparte en varias partes: toca «Elegir carpeta» y se guardan allí; para recuperarlo todo, impórtalas todas.</div></li>
           <li><div>Para pasar tu biblioteca a otro teléfono, copia ese archivo y usa <strong>Importar backup</strong>: añade los datos de un backup <strong>sin borrar los actuales</strong>.</div></li>
-          <li><div>Después de importar: si usabas una carpeta de música, vuelve a elegirla. La cola importada ya está en el reproductor.</div></li>
+          <li><div>Después de importar: si usabas una carpeta de música, vuelve a elegirla. La cola vuelve a su perfil, si ese perfil no tenía ya una.</div></li>
         </ol>
         <p class="mt-4">La copia de seguridad automática de Android no incluye los datos de ExtMusic: exportar el backup es la única forma de guardarlos. Más detalle en <a href="privacidad.html#datos">Privacidad → Qué se guarda</a>.</p>
       </div>
@@ -210,9 +214,10 @@
   <section class="marco seccion" id="apariencia" aria-labelledby="t-9">
     <h2 class="titulo-sec" id="t-9"><span class="titulo-sec__num">9</span>Apariencia</h2>
     <ul>
-      <li><strong>Tema:</strong> Claro, Oscuro o AMOLED (negro puro).</li>
+      <li><strong>Tema:</strong> Claro, Oscuro, AMOLED (negro puro) o Personalizado.</li>
+      <li><strong>Personalizado:</strong> pone una foto tuya de fondo. «Cambiar foto» elige otra y «Difuminar foto» decide cuánto se desenfoca.</li>
       <li><strong>Fondo con el color de la portada:</strong> el reproductor, el artista y el álbum se tiñen con el color de la portada (en tema oscuro).</li>
-      <li><strong>Liquid glass:</strong> cristal con efecto lupa en el mini reproductor y la barra inferior. La refracción necesita Android 13 o superior; en versiones anteriores se ve un desenfoque normal.</li>
+      <li><strong>Liquid glass:</strong> cristal con efecto lupa en el mini reproductor y la barra inferior. La refracción necesita Android 13 o superior; en versiones anteriores se ve un desenfoque normal. En Android 13+, con Liquid glass activado puedes ajustar <strong>Desenfoque</strong> y <strong>Lupa</strong>, o <strong>Restablecer</strong> los valores.</li>
     </ul>
   </section>
 
@@ -236,7 +241,7 @@
         <tr><th scope="row">Aviso de «Ahorro de batería»: el chip de audio falló</th><td>El teléfono falló al decodificar con su chip de audio y la app ahorra batería por otra vía. Apaga y enciende <strong>Ahorro de batería</strong> para reintentar.</td></tr>
         <tr><th scope="row">«No se pudo descargar» al bajar una canción</th><td>Abre su menú ⋮ para ver el motivo y toca <strong>Reintentar descarga</strong>. Si pone «No hay espacio en el teléfono», libera espacio antes.</td></tr>
         <tr><th scope="row">«No se pudo descargar: no hay espacio. Libera algo y toca para reintentar.» (actualización)</th><td>Libera espacio en el teléfono y toca para reintentar.</td></tr>
-        <tr><th scope="row">«No se exportó: tu biblioteca supera el tamaño máximo de un backup»</th><td>La biblioteca no cabe ni dejando fuera las canciones sin uso y recortando la cola, así que no se exporta.</td></tr>
+        <tr><th scope="row">«No se exportó: tu biblioteca supera el tamaño máximo de un backup»</th><td>La biblioteca no cabe en un backup ni repartida en partes, así que no se exporta.</td></tr>
         <tr><th scope="row">La app ocupa demasiado</th><td>En <em>Ajustes → Tus datos → Almacenamiento</em>, baja el <strong>Máximo de audio temporal</strong> o usa <strong>Liberar espacio</strong> (no toca descargas, Me gusta ni playlists).</td></tr>
         <tr><th scope="row">«La descarga no coincidía con la publicada…» o «La APK no era válida…»</th><td>La app ya borró el archivo por seguridad. Toca para reintentar; si se repite, revisa la conexión o descarga el APK desde <a href="versiones.html">Versiones</a>.</td></tr>
         <tr><th scope="row">«No se pudo actualizar. Revisa tu conexión.» (Inicio)</th><td>Comprueba la conexión y desliza hacia abajo en Inicio para actualizar.</td></tr>

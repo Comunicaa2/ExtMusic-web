@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Privacidad y seguridad · ExtMusic</title>
-<meta name="description" content="Qué datos guarda ExtMusic y dónde, a qué servicios se conecta, qué permisos pide y cómo verifica sus actualizaciones. Hechos comprobados en el código de la app, revisado hasta la versión 1.4.3.">
+<meta name="description" content="Qué datos guarda ExtMusic y dónde, a qué servicios se conecta, qué permisos pide y cómo verifica sus actualizaciones. Hechos comprobados en el código de la app, revisado hasta la versión 1.4.5.">
 <link rel="canonical" href="https://comunicaa2.github.io/ExtMusic-web/privacidad.html">
 <link rel="alternate" hreflang="es" href="https://comunicaa2.github.io/ExtMusic-web/privacidad.html">
 <link rel="alternate" hreflang="en" href="https://comunicaa2.github.io/ExtMusic-web/en/privacy.html">
@@ -35,7 +35,7 @@
   <div class="marco doc">
     <a class="marca" href="index.html" aria-label="ExtMusic, inicio"><img src="assets/img/icono.svg" alt="" width="28" height="28">ExtMusic</a>
     <span class="doc__tipo">Reproductor de música para Android</span>
-    <span class="doc__rev"><!-- auto:rev -->v1.4.3 · 28-11-2026<!-- /auto:rev --></span>
+    <span class="doc__rev"><!-- auto:rev -->v1.4.5 · 22-12-2026<!-- /auto:rev --></span>
     <div class="idioma" role="group" aria-label="Idioma">
       <a href="privacidad.html" aria-current="true" lang="es">ES</a>
       <span aria-hidden="true">/</span>
@@ -71,7 +71,7 @@
   <section class="marco seccion" aria-labelledby="t-pagina">
     <h1 class="titular" id="t-pagina">Privacidad y seguridad</h1>
     <p class="subtitulo">Qué guarda ExtMusic, con quién se conecta y cómo se protege. <span class="marcador">Solo hechos comprobados</span> en el código.</p>
-    <div class="aviso"><p><strong>Alcance:</strong> esta página resume una revisión del código de la versión 1.4.2 hecha para esta web el 25-11-2026, y una revisión de los cambios de la versión 1.4.3 hecha el 28-11-2026. No es una auditoría de seguridad independiente.</p></div>
+    <div class="aviso"><p><strong>Alcance:</strong> esta página resume una revisión del código de la versión 1.4.2 hecha para esta web el 25-11-2026, y una revisión de los cambios de la versión 1.4.3 hecha el 28-11-2026, y otra de los cambios de las versiones 1.4.4 y 1.4.5 hecha el 23-12-2026. No es una auditoría de seguridad independiente.</p></div>
   </section>
 
   <section class="marco seccion" id="resumen" aria-labelledby="t-resumen">
@@ -98,10 +98,11 @@
         <caption>Tabla 2. Datos que guarda la app</caption>
         <thead><tr><th scope="col">Dato</th><th scope="col">Dónde</th><th scope="col">Cómo se borra</th></tr></thead>
         <tbody>
-          <tr><th scope="row">Me gusta, playlists, historial y recomendaciones</th><td>En la base de datos interna de la app, separados por <strong>perfiles de gusto</strong>.</td><td class="nota">Al borrar un perfil se borran su historial, sus Me gusta y sus playlists («Las descargas no se tocan»). Los datos internos se borran al desinstalar la app.</td></tr>
+          <tr><th scope="row">Me gusta, playlists, historial y recomendaciones</th><td>En la base de datos interna de la app, separados por <strong>perfiles de gusto</strong>.</td><td class="nota">Al borrar un perfil se borran su historial, sus Me gusta, sus playlists, su cola y las descargas que solo tenga ese perfil. Los datos internos se borran al desinstalar la app.</td></tr>
           <tr><th scope="row">Audio temporal y portadas</th><td>Caché interna, con un máximo que eliges en Ajustes. Si al teléfono le queda poco espacio, baja a 32 MB.</td><td class="nota">Ajustes → «Liberar espacio» («Descargas, Me gusta y playlists no se tocan»).</td></tr>
-          <tr><th scope="row">Canciones descargadas</th><td>En el almacenamiento de la propia app. Si una descarga falla, la app anota la canción, el motivo y la hora para ofrecerte reintentarla, hasta que vuelvas a pedirla o se complete.</td><td class="nota">Con «Eliminar descarga» en la app, o borrando los archivos.</td></tr>
-          <tr><th scope="row">Copia de seguridad</th><td>Un archivo <code>.extmusic</code> con me gusta, playlists, historial, cola y ajustes, <strong>solo cuando tú la exportas</strong> y donde la guardes. En bibliotecas que superan el tamaño máximo se dejan fuera canciones sin uso y puede recortarse la cola. Al exportar se crea un archivo temporal en la caché, que se borra al terminar; si la app se cierra antes, se borra en la siguiente exportación.</td><td class="nota">Borrando el archivo. Cómo hacerla: <a href="documentacion.html#copias">Docs → Copias de seguridad</a>.</td></tr>
+          <tr><th scope="row">Canciones descargadas</th><td>En el almacenamiento de la propia app, anotadas por perfil. Si una descarga falla, la app anota la canción, el motivo y la hora para ofrecerte reintentarla, hasta que vuelvas a pedirla o se complete.</td><td class="nota">Con «Eliminar descarga» en la app (el archivo se borra cuando ningún perfil la tiene), o borrando los archivos.</td></tr>
+          <tr><th scope="row">Copia de seguridad</th><td>Un archivo <code>.extmusic</code> con me gusta, playlists, historial, cola y ajustes, <strong>solo cuando tú la exportas</strong> y donde la guardes. Si la biblioteca no cabe en un archivo, se reparte en varios; una cola de más de 10.000 canciones se recorta. La foto del tema Personalizado no va dentro. Al exportar se crea un archivo temporal en la caché, que se borra al terminar; si la app se cierra antes, se borra en la siguiente exportación.</td><td class="nota">Borrando el archivo. Cómo hacerla: <a href="documentacion.html#copias">Docs → Copias de seguridad</a>.</td></tr>
+          <tr><th scope="row">Foto de fondo (tema Personalizado)</th><td>Una copia reducida de la foto que eliges, en el almacenamiento de la propia app. La eliges con el selector de fotos de Android.</td><td class="nota">Se sustituye al cambiar de foto y se borra al desinstalar la app.</td></tr>
           <tr><th scope="row">Copia automática de Android</th><td><strong>Desactivada</strong> (<code>allowBackup="false"</code>): los datos de ExtMusic no se suben a la copia de seguridad de Google.</td><td class="nota nota--vacia">—</td></tr>
         </tbody>
       </table>
@@ -124,14 +125,14 @@
         </tbody>
       </table>
     </div>
-    <p class="mt-4">Todo el tráfico va cifrado (HTTPS).</p>
+    <p class="mt-4">Todo el tráfico va cifrado (HTTPS). «Compartir» no conecta con ningún servicio: entrega solo el enlace a la app que elijas.</p>
   </section>
 
   <section class="marco seccion" id="permisos" aria-labelledby="t-permisos">
     <h2 class="titulo-sec" id="t-permisos"><span class="titulo-sec__num">4</span>Permisos</h2>
     <div class="tabla">
       <table class="datos">
-        <caption>Tabla 4. Permisos declarados en la app (versión 1.4.3)</caption>
+        <caption>Tabla 4. Permisos declarados en la app (versión 1.4.5)</caption>
         <thead><tr><th scope="col">Permiso</th><th scope="col">Para qué</th></tr></thead>
         <tbody>
           <tr><th scope="row"><code>INTERNET</code></th><td>Escuchar, buscar, obtener letras y buscar actualizaciones.</td></tr>

@@ -44,6 +44,11 @@ Abre `index.html` en el navegador. Como todas las rutas son relativas, se ve igu
 La web está publicada en <https://comunicaa2.github.io/ExtMusic-web/> desde la rama `main` con GitHub Pages (*Deploy from a branch → main / root*). Cada push a `main` la actualiza en uno o dos minutos.
 Antes de subir, revisa los cambios; después, comprueba la web ya desplegada.
 
+## Google Search Console
+
+La propiedad `https://comunicaa2.github.io/ExtMusic-web/` está verificada con la etiqueta `google-site-verification` del `<head>` de `index.html`. **No la quites**: se perdería la verificación. El script de versión no la toca.
+El `robots.txt` de esta carpeta no está en la raíz del dominio, así que Google no lo usa para encontrar el sitemap: `sitemap.xml` se envía desde Search Console.
+
 ## Al publicar una versión nueva de la app (a mano)
 
 **La web se actualiza solo a mano.** El workflow «Actualizar versión» se eliminó de este repo el 26-11-2026, así que publicar una release en `Comunicaa2/ExtMusic` no cambia la web. El mismo día se eliminaron también el aviso del repo de la app (`avisar-web.yml`) y su secreto.

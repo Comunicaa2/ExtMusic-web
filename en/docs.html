@@ -36,7 +36,7 @@
   <div class="marco doc">
     <a class="marca" href="index.html" aria-label="ExtMusic, home"><img src="../assets/img/icono.svg" alt="" width="28" height="28">ExtMusic</a>
     <span class="doc__tipo">Music player for Android</span>
-    <span class="doc__rev"><!-- auto:rev -->v1.4.3 · 2026-11-28<!-- /auto:rev --></span>
+    <span class="doc__rev"><!-- auto:rev -->v1.4.5 · 2026-12-22<!-- /auto:rev --></span>
     <div class="idioma" role="group" aria-label="Language">
       <a href="../documentacion.html" lang="es" hreflang="es">ES<span class="visualmente-oculto"> (Español)</span></a>
       <span aria-hidden="true">/</span>
@@ -71,7 +71,7 @@
 <main id="content">
   <section class="marco seccion" aria-labelledby="t-page">
     <h1 class="titular" id="t-page">Documentation</h1>
-    <p class="subtitulo">How to use ExtMusic 1.4.3, <span class="marcador">with the exact names</span> of every option in the app.</p>
+    <p class="subtitulo">How to use ExtMusic 1.4.5, <span class="marcador">with the exact names</span> of every option in the app.</p>
     <div class="aviso mb-5"><p><strong>The app is in Spanish only.</strong> Each option is written as it appears on your phone, in Spanish, followed by its translation in italics. Settings are under <em>Ajustes</em> (Settings).</p></div>
     <nav class="toc" aria-label="On this page">
       <p class="etiqueta">On this page</p>
@@ -116,6 +116,7 @@
           <li><strong>Queue:</strong> tap «A continuación» (<em>Up next</em>) in the player. Drag a song's handle to reorder it, or remove it (you can undo).</li>
           <li><strong lang="es">Reproducción automática</strong> (<em>Autoplay</em>) (<em lang="es">Ajustes → Reproducción</em>): when the queue ends, it keeps playing similar songs. It can also be switched from the queue itself.</li>
           <li><strong>Sleep timer:</strong> <strong lang="es">Temporizador de sueño</strong> (<em>Sleep timer</em>) in the player's ⋮ menu.</li>
+          <li><strong lang="es">Compartir</strong> (<em>Share</em>): in the ⋮ menu of a song or of the player. It sends only the song's YouTube Music link; music on the phone has no link.</li>
           <li><strong lang="es">Barajar al reproducir una lista</strong> (<em>Shuffle when playing a list</em>): the song you pick plays first and the rest in random order.</li>
           <li><strong lang="es">Ocultar canciones explícitas</strong> (<em>Hide explicit songs</em>): they don't appear in searches, recommendations or lists.</li>
           <li><strong lang="es">Seguir sonando al cerrar la app</strong> (<em>Keep playing when the app is closed</em>): if you turn it off, the music stops when you swipe the app away from recents.</li>
@@ -130,12 +131,14 @@
 
   <section class="marco seccion" id="lyrics" aria-labelledby="t-3">
     <h2 class="titulo-sec" id="t-3"><span class="titulo-sec__num">3</span>Lyrics</h2>
-    <p>Synced lyrics come from LRCLIB and, if there are none, from KuGou. The app also uses local <code>.lrc</code> files. In the player, tap «Ver completa» (<em>See full</em>) on the lyrics card to see them full screen.</p>
+    <p>Synced lyrics come from LRCLIB and, if there are none, from KuGou. You can choose the source in <em lang="es">Ajustes → Letras</em>. The app also uses local <code>.lrc</code> files. In the player, tap «Ver completa» (<em>See full</em>) on the lyrics card to see them full screen.</p>
     <div class="tabla"><table class="datos">
       <caption>Table 2. Ajustes → Letras (Settings → Lyrics) and Descargas (Downloads)</caption>
       <thead><tr><th scope="col">Option</th><th scope="col">What it does</th></tr></thead>
       <tbody>
         <tr><th scope="row"><strong lang="es">Mostrar letras</strong> (<em>Show lyrics</em>)</th><td>Shows synced lyrics on the playback screen.</td></tr>
+        <tr><th scope="row"><strong lang="es">Relleno de la letra</strong> (<em>Lyrics fill</em>)</th><td>In full-screen lyrics, the line being sung fills in following the voice. It needs word-by-word timing, which KuGou doesn't provide; it uses a bit more processor.</td></tr>
+        <tr><th scope="row"><strong lang="es">Fuente de las letras</strong> (<em>Lyrics source</em>)</th><td><span lang="es">Automática</span> (LRCLIB and, if it doesn't have the lyrics, KuGou), <span lang="es">Solo LRCLIB</span> (LRCLIB only) or <span lang="es">Solo KuGou</span> (KuGou only).</td></tr>
         <tr><th scope="row"><strong lang="es">Tamaño del texto</strong> (<em>Text size</em>)</th><td>Size of the lyrics text.</td></tr>
         <tr><th scope="row"><strong lang="es">Sincronía de la letra</strong> (<em>Lyrics sync</em>)</th><td>If the lyrics run ahead (e.g. with Bluetooth headphones), raise it.</td></tr>
         <tr><th scope="row"><strong lang="es">Guardar letras</strong> (<em>Save lyrics</em>)</th><td>In <em lang="es">Ajustes → Descargas</em>: saves lyrics to view them offline.</td></tr>
@@ -152,7 +155,7 @@
       <thead><tr><th scope="col">Option</th><th scope="col">What it does</th></tr></thead>
       <tbody>
         <tr><th scope="row"><strong lang="es">Calidad de descarga</strong> (<em>Download quality</em>)</th><td>Quality of the downloaded files (for example, Normal · ~70 kbps · Opus).</td></tr>
-        <tr><th scope="row"><strong lang="es">Solo con WiFi</strong> (<em>Wi-Fi only</em>)</th><td>Downloads wait until there is Wi-Fi.</td></tr>
+        <tr><th scope="row"><strong lang="es">Solo con WiFi</strong> (<em>Wi-Fi only</em>)</th><td>Downloads wait until there is Wi-Fi, including those from <span lang="es">«Descargar al dar me gusta»</span> (Download when liked).</td></tr>
         <tr><th scope="row"><strong lang="es">Descargar al dar me gusta</strong> (<em>Download when liked</em>)</th><td>Every song you mark with the heart is downloaded automatically.</td></tr>
       </tbody>
     </table></div>
@@ -185,8 +188,9 @@
     <h2 class="titulo-sec" id="t-7"><span class="titulo-sec__num">7</span>Library and profiles</h2>
     <ul>
       <li><strong>Likes and playlists:</strong> in the <span lang="es">Biblioteca</span> (Library) tab. «Crear playlist» (<em>Create playlist</em>) to start one.</li>
+      <li><strong>A playlist's ⋮ menu</strong> (in the Library): <span lang="es">Reproducir</span> (Play), <span lang="es">Aleatorio</span> (Shuffle), <span lang="es">Añadir a la cola</span> (Add to queue), <span lang="es">Añadir a playlist</span> (Add to playlist), <span lang="es">Compartir</span> (Share, one link per 50 songs) and <span lang="es">Borrar</span> (Delete). Inside a playlist, each song's ⋮ menu has <strong lang="es">Quitar de esta playlist</strong> (<em>Remove from this playlist</em>).</li>
       <li><strong lang="es">Importar de YouTube</strong> (<em>Import from YouTube</em>) (link icon in the Library): paste the link of a YouTube or YouTube Music playlist or album, public or unlisted (private ones can't be imported). If you already imported it, the new songs are added.</li>
-      <li><strong lang="es">Perfiles de gusto</strong> (<em>Taste profiles</em>) (<em lang="es">Ajustes → Tus datos</em>, or «Principal» on Home): each profile has its own history, recommendations, Likes and playlists. Downloads are shared by all of them. Up to 5 profiles; a new one starts empty and doesn't change what you get in the others.</li>
+      <li><strong lang="es">Perfiles de gusto</strong> (<em>Taste profiles</em>) (<em lang="es">Ajustes → Tus datos</em>, or «Principal» on Home): each profile has its own history, recommendations, Likes, playlists, downloads and queue. If another profile already downloaded a song, it isn't downloaded again. Up to 5 profiles; a new one starts empty and doesn't change what you get in the others.</li>
       <li><strong>Don't recommend:</strong> «No recomendar» from a song's menu. The marked songs are in <em lang="es">Ajustes → Tus datos → Canciones no recomendadas</em> (<em>Songs not recommended</em>).</li>
     </ul>
   </section>
@@ -196,9 +200,9 @@
     <div class="doc-col">
       <div>
         <ol class="pasos">
-          <li><div><strong lang="es">Exportar backup</strong> (<em>Export backup</em>) (<em lang="es">Ajustes → Tus datos</em>): saves your likes, playlists, history, queue and settings to a compressed <code>.extmusic</code> file, wherever you choose. The app generates and checks the backup before opening that file; if the final write fails or the app closes at that moment, the file may be left incomplete. If your library exceeds the maximum size of a backup, unused songs are left out (those that aren't downloaded or in a playlist and have no Like, plays or “don't recommend” mark) and, if needed, the queue is trimmed.</div></li>
+          <li><div><strong lang="es">Exportar backup</strong> (<em>Export backup</em>) (<em lang="es">Ajustes → Tus datos</em>): saves your likes, playlists, history, queue and settings to a compressed <code>.extmusic</code> file, wherever you choose. The app generates and checks the backup before opening that file; if the final write fails or the app closes at that moment, the file may be left incomplete. If your library doesn't fit in a single file, the app splits it into parts: tap <span lang="es">«Elegir carpeta»</span> (Choose folder) and they are saved there; to get everything back, import all of them.</div></li>
           <li><div>To move your library to another phone, copy that file and use <strong lang="es">Importar backup</strong> (<em>Import backup</em>): it adds the data of a backup <strong>without deleting the current data</strong>.</div></li>
-          <li><div>After importing: if you used a music folder, choose it again. The imported queue is already in the player.</div></li>
+          <li><div>After importing: if you used a music folder, choose it again. The queue goes back to its profile, if that profile didn't already have one.</div></li>
         </ol>
         <p class="mt-4">Android's automatic backup doesn't include ExtMusic's data: exporting the backup is the only way to save it. More detail in <a href="privacy.html#data">Privacy → What is stored</a>.</p>
       </div>
@@ -212,9 +216,10 @@
   <section class="marco seccion" id="appearance" aria-labelledby="t-9">
     <h2 class="titulo-sec" id="t-9"><span class="titulo-sec__num">9</span>Appearance</h2>
     <ul>
-      <li><strong lang="es">Tema</strong> (<em>Theme</em>): Claro (Light), Oscuro (Dark) or AMOLED (pure black).</li>
+      <li><strong lang="es">Tema</strong> (<em>Theme</em>): Claro (Light), Oscuro (Dark), AMOLED (pure black) or Personalizado (Custom).</li>
+      <li><strong lang="es">Personalizado</strong> (<em>Custom</em>): uses a photo of yours as the background. <span lang="es">«Cambiar foto»</span> (Change photo) picks another and <span lang="es">«Difuminar foto»</span> (Blur photo) sets how blurred it is.</li>
       <li><strong lang="es">Fondo con el color de la portada</strong> (<em>Background from the cover color</em>): the player, the artist and the album are tinted with the cover's color (in the dark theme).</li>
-      <li><strong>Liquid glass:</strong> glass with a magnifier effect on the mini player and the bottom bar. Refraction needs Android 13 or later; on older versions you see a normal blur.</li>
+      <li><strong>Liquid glass:</strong> glass with a magnifier effect on the mini player and the bottom bar. Refraction needs Android 13 or later; on older versions you see a normal blur. On Android 13+, with Liquid glass on you can adjust <strong lang="es">Desenfoque</strong> (<em>Blur</em>) and <strong lang="es">Lupa</strong> (<em>Lens</em>), or <strong lang="es">Restablecer</strong> (<em>Reset</em>) the values.</li>
     </ul>
   </section>
 
@@ -238,7 +243,7 @@
         <tr><th scope="row">«Ahorro de batería» notice: the audio chip failed</th><td>The phone failed to decode with its audio chip and the app saves battery another way. Turn <strong lang="es">Ahorro de batería</strong> (<em>Battery saver</em>) off and on to retry.</td></tr>
         <tr><th scope="row">«No se pudo descargar» (Couldn't download) when downloading a song</th><td>Open its ⋮ menu to see the reason and tap <strong lang="es">Reintentar descarga</strong> (<em>Retry download</em>). If it says there's no space on the phone, free some up first.</td></tr>
         <tr><th scope="row">«No se pudo descargar: no hay espacio. Libera algo y toca para reintentar.» on an update (Couldn't download: no space. Free some up and tap to retry.)</th><td>Free up space on your phone and tap to retry.</td></tr>
-        <tr><th scope="row">«No se exportó: tu biblioteca supera el tamaño máximo de un backup» (Not exported: your library exceeds the maximum size of a backup)</th><td>The library doesn't fit even after leaving out unused songs and trimming the queue, so it isn't exported.</td></tr>
+        <tr><th scope="row">«No se exportó: tu biblioteca supera el tamaño máximo de un backup» (Not exported: your library exceeds the maximum size of a backup)</th><td>The library doesn't fit in a backup even when split into parts, so it isn't exported.</td></tr>
         <tr><th scope="row">The app takes up too much space</th><td>In <em lang="es">Ajustes → Tus datos → Almacenamiento</em> (Storage), lower <strong lang="es">Máximo de audio temporal</strong> (<em>Maximum temporary audio</em>) or use <strong lang="es">Liberar espacio</strong> (<em>Free up space</em>) (it doesn't touch downloads, Likes or playlists).</td></tr>
         <tr><th scope="row">«La descarga no coincidía con la publicada…» or «La APK no era válida…» (the download didn't match / the APK wasn't valid)</th><td>The app has already deleted the file for safety. Tap to retry; if it happens again, check your connection or download the APK from <a href="versions.html">Versions</a>.</td></tr>
         <tr><th scope="row">«No se pudo actualizar. Revisa tu conexión.» on Home (Couldn't refresh. Check your connection.)</th><td>Check your connection and pull down on Home to refresh.</td></tr>
